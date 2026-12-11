@@ -1,7 +1,7 @@
 # El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
 
 ##  Información general
-* **Nombre del proyecto:** Juego de la Serpiente en Python (Proyecto Integrador)
+* **Nombre del proyecto:** Juego de la Serpiente en Python
 * **Institución:** Universidad Internacional del Ecuador (UIDE)
 * **Carrera:** Ingeniería en Software
 * **Asignatura:** Lógica de Programación
@@ -11,18 +11,29 @@
 
 
 ##  Objetivo del sistema
-Objetivo General: 
+### Objetivo General: 
 
 Desarrollar un porgrama del juego de la serpiente aplicando las estructuras logicas y funcionales aprendidas en las horas de clases.
 
-Objetivos Especificos:
+### Objetivos Especificos:
 
 -Utilizar estructuras como condicionales y bucles para controlar el transcurso de la partida, teniendo en cuenta la sumatoria de puntos y los choques contra la cola o los muros.
 
 -Fortalecer las hailidades de resolucion de problemas y pensamiento logico mediante la creacion de un sistema funcional con el lenguaje de programacion Python
 
 
+## Problemática
+Al seleccionar el programa de la serpiente me surgieron algunas preguntas:
 
+* **¿Cuántas personas podrían jugarlo?** Una sola persona.
+* **¿De qué va a tratar el videojuego?** Consistirá en mover a una serpiente para conseguir la mayor cantidad de puntos.
+* **¿Selección de dificultad?** Habrá 3 modos de dificultad: Fácil, Medio, Difícil.
+* **¿Cuáles serán los controles?** Los controles serán arriba (8), abajo (2), derecha (6), izquierda (4) y volver al menú (5).
+* **¿Cuándo se pierde?** El juego terminará cuando la serpiente toque un muro o con su propia cola.
+
+
+## Procedimiento
+Antes de comenzar con la codificación del programa, utilice diagramas de flujo que explican el funcionamiento del sistema como los movimientos de la serpiente, el menú principal, el funcionamiento del puntaje y cuando el usuario pierde la partida. Luego comencé con el desarrollo del programa basándome en los diagramas de flujo, adaptando el funcionamiento en líneas de código y corrigiendo errores de logica.
 
 
 ##  Dificultades y cómo las solucionamos
