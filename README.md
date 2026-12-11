@@ -45,7 +45,7 @@ El juego terminará cuando la serpiente toque un muro o con su propia cola.
 Antes de comenzar con la codificación del programa, utilice diagramas de flujo que explican el funcionamiento del sistema, como los movimientos de la serpiente, el menú principal, el funcionamiento del puntaje y cuándo el usuario pierde la partida. Luego comencé con el desarrollo del programa basándome en los diagramas de flujo, adaptando el funcionamiento en líneas de código y corrigiendo errores de lógica.
 
 
-##  Dificultades y cómo las solucionamos
+##  Dificultades y Soluciones
 
 ### Limitaciones
 * Al trabajar con la consola de Python, no se lograba observar en una pantalla el movimiento de la serpiente, la obtención del punto o cuándo se pierde en el juego.
