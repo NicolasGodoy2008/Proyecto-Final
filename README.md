@@ -22,21 +22,25 @@ Objetivos Especificos:
 -Fortalecer las hailidades de resolucion de problemas y pensamiento logico mediante la creacion de un sistema funcional con el lenguaje de programacion Python
 
 
-##  Descripción de funcionalidades
-El sistema está diseñado para un jugador y cuenta con las siguientes funcionalidades principales:
-
-* **Menú de inicio y selección de dificultad:** Al iniciar, el programa da la bienvenida y permite elegir entre jugar o salir. Si se inicia la partida, el usuario selecciona entre 3 niveles de dificultad (`fácil`, `medio`, `difícil`), validados mediante listas, el operador `in` y el método `.lower()`.
-* **Sistema de movimiento por turnos:** El usuario controla la dirección de la serpiente en la consola mediante comandos numéricos (`8` arriba, `2` abajo, `4` izquierda, `6` derecha) o presiona `5` para abandonar la partida y volver al menú.
-* **Puntuación y detección de colisiones:** El sistema actualiza el tablero en consola mostrando el cuerpo de la serpiente y el objetivo. Al alcanzar el punto, se incrementa el marcador; si la cabeza choca contra los muros o contra su propia cola, se activa la condición de **Game Over** mediante sentencias `break` para finalizar el ciclo del juego.
 
 
-##  Diseño y arquitectura del sistema
-El desarrollo del software se basó previamente en el diseño de **diagramas de flujo** que modelan la lógica del menú principal, el desplazamiento por turnos de la serpiente, el conteo de puntaje y las condiciones de derrota. *(Los archivos de los diagramas se encuentran incluidos en este repositorio).*
 
+##  Dificultades y cómo las solucionamos
+
+### Limitaciones
+* Al trabajar con la consola de Python, no se lograba observar en una pantalla el movimiento de la serpiente, la obtención del punto o cuando se perdía en el juego.
+* Si el jugador escribía mal alguna opción, no le permitía continuar con el juego y aparecía un error de ejecución.
+* Cuando se ingresaba al bucle para comenzar a jugar, nunca terminaba el ciclo a pesar de obtener **Game Over**.
+
+### Soluciones
+* Para resolver el problema, decidimos realizar el juego por turnos, dividiendo el juego en dos partes: el programa le pedirá escribir la tecla para el movimiento y en la consola se verá hacia dónde se moverá la serpiente.
+* Utilicé el método `.lower()` para que la palabra que escribiera el usuario sea en minúsculas siempre.
+* Utilizamos sentencias `break` para romper el ciclo cuando se obtenía un **Game Over**.
 
 ##  Tecnologías y herramientas utilizadas
 * **Lenguaje de programación:** Python 3.15.2
 * **Editor de código:** Visual Studio Code
-* **Control de versiones:** Git y GitHub
+* **Diagramas de Flujo:** Raptor Avalonia
+* **Sistema operativo:** Windows 11
 
 
