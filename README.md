@@ -16,6 +16,7 @@ Desarrollar un porgrama del juego de la serpiente aplicando las estructuras logi
 
 Objetivos Especificos:
 -Utilizar estructuras como condicionales y bucles para controlar el transcurso de la partida, teniendo en cuenta la sumatoria de puntos y los choques contra la cola o los muros.
+
 -Fortalecer las hailidades de resolucion de problemas y pensamiento logico mediante la creacion de un sistema funcional con el lenguaje de programacion Python
 
 
