@@ -42,7 +42,7 @@ El juego terminará cuando la serpiente toque un muro o con su propia cola.
 
 
 ## Procedimiento
-Antes de comenzar con la codificación del programa, utilice diagramas de flujo que explican el funcionamiento del sistema como los movimientos de la serpiente, el menú principal, el funcionamiento del puntaje y cuando el usuario pierde la partida. Luego comencé con el desarrollo del programa basándome en los diagramas de flujo, adaptando el funcionamiento en líneas de código y corrigiendo errores de logica.
+Antes de comenzar con la codificación del programa, utilice diagramas de flujo que explican el funcionamiento del sistema, como los movimientos de la serpiente, el menú principal, el funcionamiento del puntaje y cuándo el usuario pierde la partida. Luego comencé con el desarrollo del programa basándome en los diagramas de flujo, adaptando el funcionamiento en líneas de código y corrigiendo errores de lógica.
 
 
 ##  Dificultades y cómo las solucionamos
