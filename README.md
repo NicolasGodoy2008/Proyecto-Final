@@ -13,23 +13,32 @@
 ##  Objetivo del sistema
 ### Objetivo General: 
 
-Desarrollar un porgrama del juego de la serpiente aplicando las estructuras logicas y funcionales aprendidas en las horas de clases.
+Desarrollar un programa del juego de la serpiente aplicando las estructuras lógicas y funcionales aprendidas en las horas de clases.
 
 ### Objetivos Especificos:
 
--Utilizar estructuras como condicionales y bucles para controlar el transcurso de la partida, teniendo en cuenta la sumatoria de puntos y los choques contra la cola o los muros.
+-  Utilizar estructuras como condicionales y bucles para controlar el transcurso de la partida, teniendo en cuenta la sumatoria de puntos y los choques contra la cola o los muros.
 
--Fortalecer las hailidades de resolucion de problemas y pensamiento logico mediante la creacion de un sistema funcional con el lenguaje de programacion Python
+-  Fortalecer las habilidades de resolución de problemas y pensamiento lógico mediante la creación de un sistema funcional con el lenguaje de programación Python.
 
 
 ## Problemática
-Al seleccionar el programa de la serpiente me surgieron algunas preguntas:
+Al seleccionar el programa de la serpiente, me surgieron algunas preguntas:
 
-* **¿Cuántas personas podrían jugarlo?** Una sola persona.
-* **¿De qué va a tratar el videojuego?** Consistirá en mover a una serpiente para conseguir la mayor cantidad de puntos.
-* **¿Selección de dificultad?** Habrá 3 modos de dificultad: Fácil, Medio, Difícil.
-* **¿Cuáles serán los controles?** Los controles serán arriba (8), abajo (2), derecha (6), izquierda (4) y volver al menú (5).
-* **¿Cuándo se pierde?** El juego terminará cuando la serpiente toque un muro o con su propia cola.
+* ¿Cuántas personas podrían jugarlo?
+Una sola persona
+
+* ¿De qué va a tratar el videojuego?
+Consistirá en mover a una serpiente para conseguir la mayor cantidad de puntos.
+
+* ¿Selección de dificultad?
+Habrá 3 modos de dificultad: Fácil, medio, difícil
+
+* ¿Cuáles serán los controles?
+Los controles serán arriba (8), abajo (2), derecha (6), izquierda (4) y volver al menú (5).
+
+* ¿Cuándo se pierde?
+El juego terminará cuando la serpiente toque un muro o con su propia cola.
 
 
 ## Procedimiento
