@@ -48,14 +48,14 @@ Antes de comenzar con la codificación del programa, utilice diagramas de flujo 
 ##  Dificultades y cómo las solucionamos
 
 ### Limitaciones
-* Al trabajar con la consola de Python, no se lograba observar en una pantalla el movimiento de la serpiente, la obtención del punto o cuando se perdía en el juego.
+* Al trabajar con la consola de Python, no se lograba observar en una pantalla el movimiento de la serpiente, la obtención del punto o cuándo se pierde en el juego.
 * Si el jugador escribía mal alguna opción, no le permitía continuar con el juego y aparecía un error de ejecución.
-* Cuando se ingresaba al bucle para comenzar a jugar, nunca terminaba el ciclo a pesar de obtener **Game Over**.
+* Cuando se ingresaba al bucle para comenzar a jugar, nunca terminaba el ciclo a pesar de obtener Game Over.
 
 ### Soluciones
-* Para resolver el problema, decidimos realizar el juego por turnos, dividiendo el juego en dos partes: el programa le pedirá escribir la tecla para el movimiento y en la consola se verá hacia dónde se moverá la serpiente.
-* Utilicé el método `.lower()` para que la palabra que escribiera el usuario sea en minúsculas siempre.
-* Utilizamos sentencias `break` para romper el ciclo cuando se obtenía un **Game Over**.
+* Para resolver el problema, decidimos realizar el juego por turnos, dividiendo el juego en dos partes. El programa le pedirá escribir la tecla para el movimiento y en la consola se verá hacia dónde se moverá la serpiente.
+* Utilice el método .lower() para que la palabra que escribiera el usuario sea en minúsculas siempre.
+* Utilizamos sentencias breack para romper el ciclo cuando obtenían un Game Over.
 
 ##  Tecnologías y herramientas utilizadas
 * **Lenguaje de programación:** Python 3.15.2
