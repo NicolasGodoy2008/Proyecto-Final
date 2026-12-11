@@ -47,7 +47,7 @@ Antes de comenzar con la codificación del programa, utilice diagramas de flujo 
 
 ##  Dificultades y Soluciones
 
-### Limitaciones
+### Dificultades
 * Al trabajar con la consola de Python, no se lograba observar en una pantalla el movimiento de la serpiente, la obtención del punto o cuándo se pierde en el juego.
 * Si el jugador escribía mal alguna opción, no le permitía continuar con el juego y aparecía un error de ejecución.
 * Cuando se ingresaba al bucle para comenzar a jugar, nunca terminaba el ciclo a pesar de obtener Game Over.
